@@ -1,18 +1,18 @@
 {
   "base": "EUR",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "Frankfurter (European Central Bank euro foreign exchange reference rates)",
   "sourceUrl": "https://api.frankfurter.dev/v1/latest?base=EUR",
   "rates": {
     "EUR": 1,
-    "USD": 1.0678,
-    "INR": 99.145,
-    "GBP": 0.8367,
-    "JPY": 172.73,
-    "CAD": 1.5356,
-    "AUD": 1.6437,
+    "USD": 1.0695,
+    "INR": 99.3505,
+    "GBP": 0.83718,
+    "JPY": 173.21,
+    "CAD": 1.5362,
+    "AUD": 1.6412,
     "SGD": 1.3894,
     "CHF": 0.9249,
-    "CNY": 7.1575
+    "CNY": 7.1433
   }
 }
